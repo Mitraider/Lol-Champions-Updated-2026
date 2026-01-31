@@ -15,11 +15,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "male",
-        "attackType": "close",
+        "gender": "Male",
+        "attackType": "Close",
         "releaseDate": 2013,
-        "region": "runeterra",
-        "lane": "top"
+        "region": "Runeterra",
+        "lane": "Top"
     },
     {
         "id": "Ahri",
@@ -37,11 +37,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "female",
-        "attackType": "range",
+        "gender": "Female",
+        "attackType": "Range",
         "releaseDate": 2011,
-        "region": "ionia",
-        "lane": "mid"
+        "region": "Ionia",
+        "lane": "Mid"
     },
     {
         "id": "Akali",
@@ -59,11 +59,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "female",
-        "attackType": "close",
+        "gender": "Female",
+        "attackType": "Close",
         "releaseDate": 2010,
-        "region": "ionia",
-        "lane": "top,mid"
+        "region": "Ionia",
+        "lane": "Top,Mid"
     },
     {
         "id": "Akshan",
@@ -81,11 +81,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "male",
-        "attackType": "range",
+        "gender": "Male",
+        "attackType": "Range",
         "releaseDate": 2021,
-        "region": "shurima",
-        "lane": "mid"
+        "region": "Shurima",
+        "lane": "Mid"
     },
     {
         "id": "Alistar",
@@ -103,11 +103,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "male",
-        "attackType": "close",
+        "gender": "Male",
+        "attackType": "Close",
         "releaseDate": 2009,
-        "region": "runeterra",
-        "lane": "support"
+        "region": "Runeterra",
+        "lane": "Support"
     },
     {
         "id": "Ambessa",
@@ -125,11 +125,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "female",
-        "attackType": "close",
+        "gender": "Female",
+        "attackType": "Close",
         "releaseDate": 2024,
-        "region": "noxus",
-        "lane": "top"
+        "region": "Noxus",
+        "lane": "Top"
     },
     {
         "id": "Amumu",
@@ -147,11 +147,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "male",
-        "attackType": "close",
+        "gender": "Male",
+        "attackType": "Close",
         "releaseDate": 2009,
-        "region": "shurima",
-        "lane": "jungle"
+        "region": "Shurima",
+        "lane": "Jungle"
     },
     {
         "id": "Anivia",
@@ -169,11 +169,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "female",
-        "attackType": "range",
+        "gender": "Female",
+        "attackType": "Range",
         "releaseDate": 2009,
-        "region": "freljord",
-        "lane": "mid"
+        "region": "Freljord",
+        "lane": "Mid"
     },
     {
         "id": "Annie",
@@ -191,11 +191,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "female",
-        "attackType": "range",
+        "gender": "Female",
+        "attackType": "Range",
         "releaseDate": 2009,
-        "region": "runeterra",
-        "lane": "mid"
+        "region": "Runeterra",
+        "lane": "Mid"
     },
     {
         "id": "Aphelios",
@@ -213,11 +213,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "male",
-        "attackType": "range",
+        "gender": "Male",
+        "attackType": "Range",
         "releaseDate": 2019,
-        "region": "targon",
-        "lane": "bottom"
+        "region": "Targon",
+        "lane": "Bottom"
     },
     {
         "id": "Ashe",
@@ -235,11 +235,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "female",
-        "attackType": "range",
+        "gender": "Female",
+        "attackType": "Range",
         "releaseDate": 2009,
-        "region": "freljord",
-        "lane": "bottom,support"
+        "region": "Freljord",
+        "lane": "Bottom,Support"
     },
     {
         "id": "AurelionSol",
@@ -257,11 +257,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "male",
-        "attackType": "range",
+        "gender": "Male",
+        "attackType": "Range",
         "releaseDate": 2016,
-        "region": "targon",
-        "lane": "mid"
+        "region": "Targon",
+        "lane": "Mid"
     },
     {
         "id": "Aurora",
@@ -279,11 +279,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "female",
-        "attackType": "range",
+        "gender": "Female",
+        "attackType": "Range",
         "releaseDate": 2024,
-        "region": "freljord",
-        "lane": "top,mid"
+        "region": "Freljord",
+        "lane": "Top,Mid"
     },
     {
         "id": "Azir",
@@ -301,11 +301,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "male",
-        "attackType": "range",
+        "gender": "Male",
+        "attackType": "Range",
         "releaseDate": 2014,
-        "region": "shurima",
-        "lane": "mid"
+        "region": "Shurima",
+        "lane": "Mid"
     },
     {
         "id": "Bard",
@@ -323,17 +323,17 @@
             "w": 48,
             "h": 48
         },
-        "gender": "male",
-        "attackType": "range",
+        "gender": "Male",
+        "attackType": "Range",
         "releaseDate": 2015,
-        "region": "runeterra",
-        "lane": "support"
+        "region": "Runeterra",
+        "lane": "Support"
     },
     {
         "id": "Belveth",
         "name": "Bel'Veth",
         "title": "the Empress of the Void",
-        "resource": "",
+        "resource": "None",
         "genre": "Fighter",
         "skinCount": 4,
         "image": {
@@ -345,11 +345,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "female",
-        "attackType": "close",
+        "gender": "Female",
+        "attackType": "Close",
         "releaseDate": 2022,
-        "region": "void",
-        "lane": "jungle"
+        "region": "Void",
+        "lane": "Jungle"
     },
     {
         "id": "Blitzcrank",
@@ -367,11 +367,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "male",
-        "attackType": "close",
+        "gender": "Male",
+        "attackType": "Close",
         "releaseDate": 2009,
-        "region": "zaun",
-        "lane": "support"
+        "region": "Zaun",
+        "lane": "Support"
     },
     {
         "id": "Brand",
@@ -389,11 +389,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "male",
-        "attackType": "range",
+        "gender": "Male",
+        "attackType": "Range",
         "releaseDate": 2011,
-        "region": "runeterra",
-        "lane": "jungle,support"
+        "region": "Runeterra",
+        "lane": "Jungle,Support"
     },
     {
         "id": "Braum",
@@ -411,17 +411,17 @@
             "w": 48,
             "h": 48
         },
-        "gender": "male",
-        "attackType": "close",
+        "gender": "Male",
+        "attackType": "Close",
         "releaseDate": 2014,
-        "region": "freljord",
-        "lane": "support"
+        "region": "Freljord",
+        "lane": "Support"
     },
     {
         "id": "Briar",
         "name": "Briar",
         "title": "the Restrained Hunger",
-        "resource": "Fury",
+        "resource": "Frenzy",
         "genre": "Fighter,Assassin",
         "skinCount": 4,
         "image": {
@@ -433,11 +433,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "female",
-        "attackType": "close",
+        "gender": "Female",
+        "attackType": "Close",
         "releaseDate": 2023,
-        "region": "noxus",
-        "lane": "jungle"
+        "region": "Noxus",
+        "lane": "Jungle"
     },
     {
         "id": "Caitlyn",
@@ -455,11 +455,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "female",
-        "attackType": "range",
+        "gender": "Female",
+        "attackType": "Range",
         "releaseDate": 2011,
-        "region": "piltover",
-        "lane": "bottom"
+        "region": "Piltover",
+        "lane": "Bottom"
     },
     {
         "id": "Camille",
@@ -477,11 +477,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "female",
-        "attackType": "close",
+        "gender": "Female",
+        "attackType": "Close",
         "releaseDate": 2016,
-        "region": "piltover",
-        "lane": "top"
+        "region": "Piltover",
+        "lane": "Top"
     },
     {
         "id": "Cassiopeia",
@@ -499,11 +499,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "female",
-        "attackType": "range",
+        "gender": "Female",
+        "attackType": "Range",
         "releaseDate": 2010,
-        "region": "noxus",
-        "lane": "mid"
+        "region": "Noxus",
+        "lane": "Mid"
     },
     {
         "id": "Chogath",
@@ -522,10 +522,10 @@
             "h": 48
         },
         "gender": "",
-        "attackType": "close",
+        "attackType": "Close",
         "releaseDate": 2009,
-        "region": "void",
-        "lane": "top"
+        "region": "Void",
+        "lane": "Top"
     },
     {
         "id": "Corki",
@@ -543,11 +543,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "male",
-        "attackType": "range",
+        "gender": "Male",
+        "attackType": "Range",
         "releaseDate": 2009,
-        "region": "bandle",
-        "lane": "mid"
+        "region": "Bandle",
+        "lane": "Mid"
     },
     {
         "id": "Darius",
@@ -565,11 +565,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "male",
-        "attackType": "close",
+        "gender": "Male",
+        "attackType": "Close",
         "releaseDate": 2012,
-        "region": "noxus",
-        "lane": "top"
+        "region": "Noxus",
+        "lane": "Top"
     },
     {
         "id": "Diana",
@@ -587,11 +587,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "female",
-        "attackType": "close",
+        "gender": "Female",
+        "attackType": "Close",
         "releaseDate": 2012,
-        "region": "targon",
-        "lane": "jungle,mid"
+        "region": "Targon",
+        "lane": "Jungle,Mid"
     },
     {
         "id": "DrMundo",
@@ -609,11 +609,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "male",
-        "attackType": "close",
+        "gender": "Male",
+        "attackType": "Close",
         "releaseDate": 2009,
-        "region": "zaun",
-        "lane": "top,jungle"
+        "region": "Zaun",
+        "lane": "Top,Jungle"
     },
     {
         "id": "Draven",
@@ -631,11 +631,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "male",
-        "attackType": "range",
+        "gender": "Male",
+        "attackType": "Range",
         "releaseDate": 2012,
-        "region": "noxus",
-        "lane": "bottom"
+        "region": "Noxus",
+        "lane": "Bottom"
     },
     {
         "id": "Ekko",
@@ -653,11 +653,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "male",
-        "attackType": "close",
+        "gender": "Male",
+        "attackType": "Close",
         "releaseDate": 2015,
-        "region": "zaun",
-        "lane": "jungle,mid"
+        "region": "Zaun",
+        "lane": "Jungle,Mid"
     },
     {
         "id": "Elise",
@@ -675,11 +675,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "female",
-        "attackType": "range",
+        "gender": "Female",
+        "attackType": "Range",
         "releaseDate": 2012,
-        "region": "shadow-isles",
-        "lane": "jungle"
+        "region": "Shadow-isles",
+        "lane": "Jungle"
     },
     {
         "id": "Evelynn",
@@ -697,11 +697,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "female",
-        "attackType": "close",
+        "gender": "Female",
+        "attackType": "Close",
         "releaseDate": 2009,
-        "region": "runeterra",
-        "lane": "jungle"
+        "region": "Runeterra",
+        "lane": "Jungle"
     },
     {
         "id": "Ezreal",
@@ -719,11 +719,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "male",
-        "attackType": "range",
+        "gender": "Male",
+        "attackType": "Range",
         "releaseDate": 2010,
-        "region": "piltover",
-        "lane": "bottom"
+        "region": "Piltover",
+        "lane": "Bottom"
     },
     {
         "id": "Fiddlesticks",
@@ -741,11 +741,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "male",
-        "attackType": "close",
+        "gender": "Male",
+        "attackType": "Close",
         "releaseDate": 2009,
-        "region": "runeterra",
-        "lane": "jungle"
+        "region": "Runeterra",
+        "lane": "Jungle"
     },
     {
         "id": "Fiora",
@@ -763,11 +763,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "female",
-        "attackType": "close",
+        "gender": "Female",
+        "attackType": "Close",
         "releaseDate": 2012,
-        "region": "demacia",
-        "lane": "top"
+        "region": "Demacia",
+        "lane": "Top"
     },
     {
         "id": "Fizz",
@@ -785,11 +785,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "male",
-        "attackType": "close",
+        "gender": "Male",
+        "attackType": "Close",
         "releaseDate": 2011,
-        "region": "runeterra",
-        "lane": "mid"
+        "region": "Runeterra",
+        "lane": "Mid"
     },
     {
         "id": "Galio",
@@ -807,11 +807,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "male",
-        "attackType": "close",
+        "gender": "Male",
+        "attackType": "Close",
         "releaseDate": 2010,
-        "region": "demacia",
-        "lane": "mid"
+        "region": "Demacia",
+        "lane": "Mid"
     },
     {
         "id": "Gangplank",
@@ -829,11 +829,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "male",
-        "attackType": "close",
+        "gender": "Male",
+        "attackType": "Close",
         "releaseDate": 2009,
-        "region": "bilgewater",
-        "lane": "top"
+        "region": "Bilgewater",
+        "lane": "Top"
     },
     {
         "id": "Garen",
@@ -851,11 +851,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "male",
-        "attackType": "close",
+        "gender": "Male",
+        "attackType": "Close",
         "releaseDate": 2010,
-        "region": "demacia",
-        "lane": "top"
+        "region": "Demacia",
+        "lane": "Top"
     },
     {
         "id": "Gnar",
@@ -873,11 +873,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "male",
-        "attackType": "range",
+        "gender": "Male",
+        "attackType": "Range",
         "releaseDate": 2014,
-        "region": "freljord",
-        "lane": "top"
+        "region": "Freljord",
+        "lane": "Top"
     },
     {
         "id": "Gragas",
@@ -895,11 +895,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "male",
-        "attackType": "close",
+        "gender": "Male",
+        "attackType": "Close",
         "releaseDate": 2010,
-        "region": "freljord",
-        "lane": "top,jungle"
+        "region": "Freljord",
+        "lane": "Top,Jungle"
     },
     {
         "id": "Graves",
@@ -917,11 +917,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "male",
-        "attackType": "range",
+        "gender": "Male",
+        "attackType": "Range",
         "releaseDate": 2011,
-        "region": "bilgewater",
-        "lane": "jungle"
+        "region": "Bilgewater",
+        "lane": "Jungle"
     },
     {
         "id": "Gwen",
@@ -939,11 +939,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "female",
-        "attackType": "close",
+        "gender": "Female",
+        "attackType": "Close",
         "releaseDate": 2021,
-        "region": "shadow-isles",
-        "lane": "top"
+        "region": "Shadow-isles",
+        "lane": "Top"
     },
     {
         "id": "Hecarim",
@@ -961,11 +961,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "male",
-        "attackType": "close",
+        "gender": "Male",
+        "attackType": "Close",
         "releaseDate": 2012,
-        "region": "shadow-isles",
-        "lane": "jungle"
+        "region": "Shadow-isles",
+        "lane": "Jungle"
     },
     {
         "id": "Heimerdinger",
@@ -983,11 +983,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "male",
-        "attackType": "range",
+        "gender": "Male",
+        "attackType": "Range",
         "releaseDate": 2009,
-        "region": "piltover",
-        "lane": "top"
+        "region": "Piltover",
+        "lane": "Top"
     },
     {
         "id": "Hwei",
@@ -1005,11 +1005,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "male",
-        "attackType": "range",
+        "gender": "Male",
+        "attackType": "Range",
         "releaseDate": 2023,
-        "region": "ionia",
-        "lane": "mid,support"
+        "region": "Ionia",
+        "lane": "Mid,Support"
     },
     {
         "id": "Illaoi",
@@ -1027,11 +1027,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "female",
-        "attackType": "close",
+        "gender": "Female",
+        "attackType": "Close",
         "releaseDate": 2015,
-        "region": "bilgewater",
-        "lane": "top"
+        "region": "Bilgewater",
+        "lane": "Top"
     },
     {
         "id": "Irelia",
@@ -1049,11 +1049,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "female",
-        "attackType": "close",
+        "gender": "Female",
+        "attackType": "Close",
         "releaseDate": 2010,
-        "region": "ionia",
-        "lane": "top,mid"
+        "region": "Ionia",
+        "lane": "Top,Mid"
     },
     {
         "id": "Ivern",
@@ -1071,11 +1071,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "male",
-        "attackType": "close",
+        "gender": "Male",
+        "attackType": "Close",
         "releaseDate": 2016,
-        "region": "ionia",
-        "lane": "jungle"
+        "region": "Ionia",
+        "lane": "Jungle"
     },
     {
         "id": "Janna",
@@ -1093,11 +1093,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "female",
-        "attackType": "range",
+        "gender": "Female",
+        "attackType": "Range",
         "releaseDate": 2009,
-        "region": "zaun",
-        "lane": "support"
+        "region": "Zaun",
+        "lane": "Support"
     },
     {
         "id": "JarvanIV",
@@ -1115,11 +1115,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "male",
-        "attackType": "close",
+        "gender": "Male",
+        "attackType": "Close",
         "releaseDate": 2011,
-        "region": "demacia",
-        "lane": "jungle"
+        "region": "Demacia",
+        "lane": "Jungle"
     },
     {
         "id": "Jax",
@@ -1137,11 +1137,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "male",
-        "attackType": "close",
+        "gender": "Male",
+        "attackType": "Close",
         "releaseDate": 2009,
-        "region": "runeterra",
-        "lane": "top,jungle"
+        "region": "Runeterra",
+        "lane": "Top,Jungle"
     },
     {
         "id": "Jayce",
@@ -1159,11 +1159,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "male",
-        "attackType": "range",
+        "gender": "Male",
+        "attackType": "Range",
         "releaseDate": 2012,
-        "region": "piltover",
-        "lane": "top"
+        "region": "Piltover",
+        "lane": "Top"
     },
     {
         "id": "Jhin",
@@ -1181,11 +1181,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "male",
-        "attackType": "range",
+        "gender": "Male",
+        "attackType": "Range",
         "releaseDate": 2016,
-        "region": "ionia",
-        "lane": "bottom"
+        "region": "Ionia",
+        "lane": "Bottom"
     },
     {
         "id": "Jinx",
@@ -1203,11 +1203,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "female",
-        "attackType": "range",
+        "gender": "Female",
+        "attackType": "Range",
         "releaseDate": 2013,
-        "region": "zaun",
-        "lane": "bottom"
+        "region": "Zaun",
+        "lane": "Bottom"
     },
     {
         "id": "KSante",
@@ -1225,11 +1225,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "male",
-        "attackType": "close",
+        "gender": "Male",
+        "attackType": "Close",
         "releaseDate": 2022,
-        "region": "shurima",
-        "lane": "top"
+        "region": "Shurima",
+        "lane": "Top"
     },
     {
         "id": "Kaisa",
@@ -1247,11 +1247,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "female",
-        "attackType": "range",
+        "gender": "Female",
+        "attackType": "Range",
         "releaseDate": 2018,
-        "region": "void",
-        "lane": "bottom"
+        "region": "Void",
+        "lane": "Bottom"
     },
     {
         "id": "Kalista",
@@ -1269,11 +1269,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "female",
-        "attackType": "range",
+        "gender": "Female",
+        "attackType": "Range",
         "releaseDate": 2014,
-        "region": "shadow-isles",
-        "lane": "bottom"
+        "region": "Shadow-isles",
+        "lane": "Bottom"
     },
     {
         "id": "Karma",
@@ -1291,11 +1291,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "female",
-        "attackType": "range",
+        "gender": "Female",
+        "attackType": "Range",
         "releaseDate": 2011,
-        "region": "ionia",
-        "lane": "mid,support"
+        "region": "Ionia",
+        "lane": "Mid,Support"
     },
     {
         "id": "Karthus",
@@ -1313,11 +1313,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "male",
-        "attackType": "range",
+        "gender": "Male",
+        "attackType": "Range",
         "releaseDate": 2009,
-        "region": "shadow-isles",
-        "lane": "jungle"
+        "region": "Shadow-isles",
+        "lane": "Jungle"
     },
     {
         "id": "Kassadin",
@@ -1335,11 +1335,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "male",
-        "attackType": "close",
+        "gender": "Male",
+        "attackType": "Close",
         "releaseDate": 2009,
-        "region": "void",
-        "lane": "mid"
+        "region": "Void",
+        "lane": "Mid"
     },
     {
         "id": "Katarina",
@@ -1357,11 +1357,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "female",
-        "attackType": "close",
+        "gender": "Female",
+        "attackType": "Close",
         "releaseDate": 2009,
-        "region": "noxus",
-        "lane": "mid"
+        "region": "Noxus",
+        "lane": "Mid"
     },
     {
         "id": "Kayle",
@@ -1379,11 +1379,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "female",
-        "attackType": "close",
+        "gender": "Female",
+        "attackType": "Close",
         "releaseDate": 2009,
-        "region": "demacia",
-        "lane": "top"
+        "region": "Demacia",
+        "lane": "Top"
     },
     {
         "id": "Kayn",
@@ -1401,11 +1401,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "male",
-        "attackType": "close",
+        "gender": "Male",
+        "attackType": "Close",
         "releaseDate": 2017,
-        "region": "ionia",
-        "lane": "jungle"
+        "region": "Ionia",
+        "lane": "Jungle"
     },
     {
         "id": "Kennen",
@@ -1423,11 +1423,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "male",
-        "attackType": "range",
+        "gender": "Male",
+        "attackType": "Range",
         "releaseDate": 2010,
-        "region": "ionia",
-        "lane": "top"
+        "region": "Ionia",
+        "lane": "Top"
     },
     {
         "id": "Khazix",
@@ -1445,11 +1445,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "male",
-        "attackType": "close",
+        "gender": "Male",
+        "attackType": "Close",
         "releaseDate": 2012,
-        "region": "void",
-        "lane": "jungle"
+        "region": "Void",
+        "lane": "Jungle"
     },
     {
         "id": "Kindred",
@@ -1467,11 +1467,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "female",
-        "attackType": "range",
+        "gender": "Female",
+        "attackType": "Range",
         "releaseDate": 2015,
-        "region": "runeterra",
-        "lane": "jungle"
+        "region": "Runeterra",
+        "lane": "Jungle"
     },
     {
         "id": "Kled",
@@ -1489,11 +1489,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "male",
-        "attackType": "close",
+        "gender": "Male",
+        "attackType": "Close",
         "releaseDate": 2016,
-        "region": "noxus",
-        "lane": "top"
+        "region": "Noxus",
+        "lane": "Top"
     },
     {
         "id": "KogMaw",
@@ -1511,11 +1511,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "male",
-        "attackType": "range",
+        "gender": "Male",
+        "attackType": "Range",
         "releaseDate": 2010,
-        "region": "void",
-        "lane": "bottom"
+        "region": "Void",
+        "lane": "Bottom"
     },
     {
         "id": "Leblanc",
@@ -1533,11 +1533,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "female",
-        "attackType": "range",
+        "gender": "Female",
+        "attackType": "Range",
         "releaseDate": 2010,
-        "region": "noxus",
-        "lane": "mid"
+        "region": "Noxus",
+        "lane": "Mid"
     },
     {
         "id": "LeeSin",
@@ -1555,11 +1555,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "male",
-        "attackType": "close",
+        "gender": "Male",
+        "attackType": "Close",
         "releaseDate": 2011,
-        "region": "ionia",
-        "lane": "jungle"
+        "region": "Ionia",
+        "lane": "Jungle"
     },
     {
         "id": "Leona",
@@ -1577,11 +1577,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "female",
-        "attackType": "close",
+        "gender": "Female",
+        "attackType": "Close",
         "releaseDate": 2011,
-        "region": "targon",
-        "lane": "support"
+        "region": "Targon",
+        "lane": "Support"
     },
     {
         "id": "Lillia",
@@ -1599,11 +1599,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "female",
-        "attackType": "close",
+        "gender": "Female",
+        "attackType": "Close",
         "releaseDate": 2020,
-        "region": "ionia",
-        "lane": "jungle"
+        "region": "Ionia",
+        "lane": "Jungle"
     },
     {
         "id": "Lissandra",
@@ -1621,11 +1621,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "female",
-        "attackType": "range",
+        "gender": "Female",
+        "attackType": "Range",
         "releaseDate": 2013,
-        "region": "freljord",
-        "lane": "mid"
+        "region": "Freljord",
+        "lane": "Mid"
     },
     {
         "id": "Lucian",
@@ -1643,11 +1643,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "male",
-        "attackType": "range",
+        "gender": "Male",
+        "attackType": "Range",
         "releaseDate": 2013,
-        "region": "runeterra",
-        "lane": "bottom"
+        "region": "Runeterra",
+        "lane": "Bottom"
     },
     {
         "id": "Lulu",
@@ -1665,11 +1665,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "female",
-        "attackType": "range",
+        "gender": "Female",
+        "attackType": "Range",
         "releaseDate": 2012,
-        "region": "bandle",
-        "lane": "support"
+        "region": "Bandle",
+        "lane": "Support"
     },
     {
         "id": "Lux",
@@ -1687,11 +1687,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "female",
-        "attackType": "range",
+        "gender": "Female",
+        "attackType": "Range",
         "releaseDate": 2010,
-        "region": "demacia",
-        "lane": "mid,support"
+        "region": "Demacia",
+        "lane": "Mid,Support"
     },
     {
         "id": "Malphite",
@@ -1709,11 +1709,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "male",
-        "attackType": "close",
+        "gender": "Male",
+        "attackType": "Close",
         "releaseDate": 2009,
-        "region": "ixtal",
-        "lane": "top"
+        "region": "Ixtal",
+        "lane": "Top"
     },
     {
         "id": "Malzahar",
@@ -1731,11 +1731,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "male",
-        "attackType": "range",
+        "gender": "Male",
+        "attackType": "Range",
         "releaseDate": 2010,
-        "region": "void",
-        "lane": "mid"
+        "region": "Void",
+        "lane": "Mid"
     },
     {
         "id": "Maokai",
@@ -1753,11 +1753,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "male",
-        "attackType": "close",
+        "gender": "Male",
+        "attackType": "Close",
         "releaseDate": 2011,
-        "region": "shadow-isles",
-        "lane": "support"
+        "region": "Shadow-isles",
+        "lane": "Support"
     },
     {
         "id": "MasterYi",
@@ -1775,11 +1775,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "male",
-        "attackType": "close",
+        "gender": "Male",
+        "attackType": "Close",
         "releaseDate": 2009,
-        "region": "ionia",
-        "lane": "jungle"
+        "region": "Ionia",
+        "lane": "Jungle"
     },
     {
         "id": "Mel",
@@ -1797,11 +1797,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "female",
-        "attackType": "range",
+        "gender": "Female",
+        "attackType": "Range",
         "releaseDate": 2025,
-        "region": "noxus",
-        "lane": "mid,support"
+        "region": "Noxus",
+        "lane": "Mid,Support"
     },
     {
         "id": "Milio",
@@ -1819,11 +1819,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "male",
-        "attackType": "range",
+        "gender": "Male",
+        "attackType": "Range",
         "releaseDate": 2023,
-        "region": "ixtal",
-        "lane": "support"
+        "region": "Ixtal",
+        "lane": "Support"
     },
     {
         "id": "MissFortune",
@@ -1841,11 +1841,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "female",
-        "attackType": "range",
+        "gender": "Female",
+        "attackType": "Range",
         "releaseDate": 2010,
-        "region": "bilgewater",
-        "lane": "bottom"
+        "region": "Bilgewater",
+        "lane": "Bottom"
     },
     {
         "id": "Mordekaiser",
@@ -1863,11 +1863,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "male",
-        "attackType": "close",
+        "gender": "Male",
+        "attackType": "Close",
         "releaseDate": 2010,
-        "region": "noxus",
-        "lane": "top"
+        "region": "Noxus",
+        "lane": "Top"
     },
     {
         "id": "Morgana",
@@ -1885,11 +1885,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "female",
-        "attackType": "range",
+        "gender": "Female",
+        "attackType": "Range",
         "releaseDate": 2009,
-        "region": "demacia",
-        "lane": "mid,support"
+        "region": "Demacia",
+        "lane": "Mid,Support"
     },
     {
         "id": "Naafiri",
@@ -1907,11 +1907,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "female",
-        "attackType": "close",
+        "gender": "Female",
+        "attackType": "Close",
         "releaseDate": 2023,
-        "region": "shurima",
-        "lane": "jungle,mid"
+        "region": "Shurima",
+        "lane": "Jungle,Mid"
     },
     {
         "id": "Nami",
@@ -1929,11 +1929,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "female",
-        "attackType": "range",
+        "gender": "Female",
+        "attackType": "Range",
         "releaseDate": 2012,
-        "region": "runeterra",
-        "lane": "support"
+        "region": "Runeterra",
+        "lane": "Support"
     },
     {
         "id": "Nasus",
@@ -1951,11 +1951,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "male",
-        "attackType": "close",
+        "gender": "Male",
+        "attackType": "Close",
         "releaseDate": 2009,
-        "region": "shurima",
-        "lane": "top"
+        "region": "Shurima",
+        "lane": "Top"
     },
     {
         "id": "Nautilus",
@@ -1973,11 +1973,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "male",
-        "attackType": "close",
+        "gender": "Male",
+        "attackType": "Close",
         "releaseDate": 2012,
-        "region": "bilgewater",
-        "lane": "support"
+        "region": "Bilgewater",
+        "lane": "Support"
     },
     {
         "id": "Neeko",
@@ -1995,11 +1995,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "female",
-        "attackType": "range",
+        "gender": "Female",
+        "attackType": "Range",
         "releaseDate": 2018,
-        "region": "ixtal",
-        "lane": "mid,support"
+        "region": "Ixtal",
+        "lane": "Mid,Support"
     },
     {
         "id": "Nidalee",
@@ -2017,11 +2017,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "female",
-        "attackType": "range",
+        "gender": "Female",
+        "attackType": "Range",
         "releaseDate": 2009,
-        "region": "ixtal",
-        "lane": "jungle"
+        "region": "Ixtal",
+        "lane": "Jungle"
     },
     {
         "id": "Nilah",
@@ -2039,11 +2039,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "female",
-        "attackType": "close",
+        "gender": "Female",
+        "attackType": "Close",
         "releaseDate": 2022,
-        "region": "bilgewater",
-        "lane": "bottom"
+        "region": "Bilgewater",
+        "lane": "Bottom"
     },
     {
         "id": "Nocturne",
@@ -2061,11 +2061,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "divers",
-        "attackType": "close",
+        "gender": "Divers",
+        "attackType": "Close",
         "releaseDate": 2011,
-        "region": "runeterra",
-        "lane": "jungle"
+        "region": "Runeterra",
+        "lane": "Jungle"
     },
     {
         "id": "Nunu",
@@ -2083,11 +2083,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "male",
-        "attackType": "close",
+        "gender": "Male",
+        "attackType": "Close",
         "releaseDate": 2009,
-        "region": "freljord",
-        "lane": "jungle"
+        "region": "Freljord",
+        "lane": "Jungle"
     },
     {
         "id": "Olaf",
@@ -2105,11 +2105,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "male",
-        "attackType": "close",
+        "gender": "Male",
+        "attackType": "Close",
         "releaseDate": 2010,
-        "region": "freljord",
-        "lane": "top"
+        "region": "Freljord",
+        "lane": "Top"
     },
     {
         "id": "Orianna",
@@ -2127,11 +2127,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "female",
-        "attackType": "range",
+        "gender": "Female",
+        "attackType": "Range",
         "releaseDate": 2011,
-        "region": "piltover",
-        "lane": "mid"
+        "region": "Piltover",
+        "lane": "Mid"
     },
     {
         "id": "Ornn",
@@ -2149,11 +2149,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "male",
-        "attackType": "close",
+        "gender": "Male",
+        "attackType": "Close",
         "releaseDate": 2017,
-        "region": "freljord",
-        "lane": "top"
+        "region": "Freljord",
+        "lane": "Top"
     },
     {
         "id": "Pantheon",
@@ -2171,11 +2171,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "male",
-        "attackType": "close",
+        "gender": "Male",
+        "attackType": "Close",
         "releaseDate": 2010,
-        "region": "targon",
-        "lane": "top,jungle,support"
+        "region": "Targon",
+        "lane": "Top,Jungle,Support"
     },
     {
         "id": "Poppy",
@@ -2193,11 +2193,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "female",
-        "attackType": "close",
+        "gender": "Female",
+        "attackType": "Close",
         "releaseDate": 2010,
-        "region": "demacia",
-        "lane": "top,jungle"
+        "region": "Demacia",
+        "lane": "Top,Jungle"
     },
     {
         "id": "Pyke",
@@ -2215,11 +2215,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "male",
-        "attackType": "close",
+        "gender": "Male",
+        "attackType": "Close",
         "releaseDate": 2018,
-        "region": "bilgewater",
-        "lane": "support"
+        "region": "Bilgewater",
+        "lane": "Support"
     },
     {
         "id": "Qiyana",
@@ -2237,11 +2237,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "female",
-        "attackType": "close",
+        "gender": "Female",
+        "attackType": "Close",
         "releaseDate": 2019,
-        "region": "ixtal",
-        "lane": "jungle,mid"
+        "region": "Ixtal",
+        "lane": "Jungle,Mid"
     },
     {
         "id": "Quinn",
@@ -2259,11 +2259,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "female",
-        "attackType": "range",
+        "gender": "Female",
+        "attackType": "Range",
         "releaseDate": 2013,
-        "region": "demacia",
-        "lane": "top"
+        "region": "Demacia",
+        "lane": "Top"
     },
     {
         "id": "Rakan",
@@ -2281,11 +2281,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "male",
-        "attackType": "close",
+        "gender": "Male",
+        "attackType": "Close",
         "releaseDate": 2017,
-        "region": "ionia",
-        "lane": "support"
+        "region": "Ionia",
+        "lane": "Support"
     },
     {
         "id": "Rammus",
@@ -2303,11 +2303,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "male",
-        "attackType": "close",
+        "gender": "Male",
+        "attackType": "Close",
         "releaseDate": 2009,
-        "region": "shurima",
-        "lane": "top,jungle"
+        "region": "Shurima",
+        "lane": "Top,Jungle"
     },
     {
         "id": "RekSai",
@@ -2325,11 +2325,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "female",
-        "attackType": "close",
+        "gender": "Female",
+        "attackType": "Close",
         "releaseDate": 2014,
-        "region": "void",
-        "lane": "jungle"
+        "region": "Void",
+        "lane": "Jungle"
     },
     {
         "id": "Rell",
@@ -2347,11 +2347,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "female",
-        "attackType": "close",
+        "gender": "Female",
+        "attackType": "Close",
         "releaseDate": 2020,
-        "region": "noxus",
-        "lane": "support"
+        "region": "Noxus",
+        "lane": "Support"
     },
     {
         "id": "Renata",
@@ -2369,11 +2369,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "female",
-        "attackType": "range",
+        "gender": "Female",
+        "attackType": "Range",
         "releaseDate": 2022,
-        "region": "zaun",
-        "lane": "support"
+        "region": "Zaun",
+        "lane": "Support"
     },
     {
         "id": "Renekton",
@@ -2391,11 +2391,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "male",
-        "attackType": "close",
+        "gender": "Male",
+        "attackType": "Close",
         "releaseDate": 2011,
-        "region": "shurima",
-        "lane": "top"
+        "region": "Shurima",
+        "lane": "Top"
     },
     {
         "id": "Rengar",
@@ -2413,11 +2413,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "male",
-        "attackType": "close",
+        "gender": "Male",
+        "attackType": "Close",
         "releaseDate": 2012,
-        "region": "ixtal",
-        "lane": "jungle"
+        "region": "Ixtal",
+        "lane": "Jungle"
     },
     {
         "id": "Riven",
@@ -2435,11 +2435,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "female",
-        "attackType": "close",
+        "gender": "Female",
+        "attackType": "Close",
         "releaseDate": 2011,
-        "region": "noxus",
-        "lane": "top"
+        "region": "Noxus",
+        "lane": "Top"
     },
     {
         "id": "Rumble",
@@ -2457,11 +2457,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "male",
-        "attackType": "close",
+        "gender": "Male",
+        "attackType": "Close",
         "releaseDate": 2011,
-        "region": "bandle",
-        "lane": "top"
+        "region": "Bandle",
+        "lane": "Top"
     },
     {
         "id": "Ryze",
@@ -2479,11 +2479,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "male",
-        "attackType": "range",
+        "gender": "Male",
+        "attackType": "Range",
         "releaseDate": 2009,
-        "region": "runeterra",
-        "lane": "mid"
+        "region": "Runeterra",
+        "lane": "Mid"
     },
     {
         "id": "Samira",
@@ -2501,11 +2501,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "female",
-        "attackType": "range",
+        "gender": "Female",
+        "attackType": "Range",
         "releaseDate": 2020,
-        "region": "noxus",
-        "lane": "bottom"
+        "region": "Noxus",
+        "lane": "Bottom"
     },
     {
         "id": "Sejuani",
@@ -2523,11 +2523,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "female",
-        "attackType": "close",
+        "gender": "Female",
+        "attackType": "Close",
         "releaseDate": 2012,
-        "region": "freljord",
-        "lane": "jungle"
+        "region": "Freljord",
+        "lane": "Jungle"
     },
     {
         "id": "Senna",
@@ -2545,11 +2545,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "female",
-        "attackType": "range",
+        "gender": "Female",
+        "attackType": "Range",
         "releaseDate": 2019,
-        "region": "runeterra",
-        "lane": "bottom,support"
+        "region": "Runeterra",
+        "lane": "Bottom,Support"
     },
     {
         "id": "Seraphine",
@@ -2567,11 +2567,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "female",
-        "attackType": "range",
+        "gender": "Female",
+        "attackType": "Range",
         "releaseDate": 2020,
-        "region": "piltover",
-        "lane": "bottom,support"
+        "region": "Piltover",
+        "lane": "Bottom,Support"
     },
     {
         "id": "Sett",
@@ -2589,11 +2589,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "male",
-        "attackType": "close",
+        "gender": "Male",
+        "attackType": "Close",
         "releaseDate": 2020,
-        "region": "ionia",
-        "lane": "top"
+        "region": "Ionia",
+        "lane": "Top"
     },
     {
         "id": "Shaco",
@@ -2611,11 +2611,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "male",
-        "attackType": "close",
+        "gender": "Male",
+        "attackType": "Close",
         "releaseDate": 2009,
-        "region": "runeterra",
-        "lane": "jungle"
+        "region": "Runeterra",
+        "lane": "Jungle"
     },
     {
         "id": "Shen",
@@ -2633,11 +2633,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "male",
-        "attackType": "close",
+        "gender": "Male",
+        "attackType": "Close",
         "releaseDate": 2010,
-        "region": "ionia",
-        "lane": "top"
+        "region": "Ionia",
+        "lane": "Top"
     },
     {
         "id": "Shyvana",
@@ -2655,11 +2655,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "female",
-        "attackType": "close",
+        "gender": "Female",
+        "attackType": "Close",
         "releaseDate": 2011,
-        "region": "demacia",
-        "lane": "jungle"
+        "region": "Demacia",
+        "lane": "Jungle"
     },
     {
         "id": "Singed",
@@ -2677,11 +2677,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "male",
-        "attackType": "close",
+        "gender": "Male",
+        "attackType": "Close",
         "releaseDate": 2009,
-        "region": "zaun",
-        "lane": "top"
+        "region": "Zaun",
+        "lane": "Top"
     },
     {
         "id": "Sion",
@@ -2699,11 +2699,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "male",
-        "attackType": "close",
+        "gender": "Male",
+        "attackType": "Close",
         "releaseDate": 2009,
-        "region": "noxus",
-        "lane": "top"
+        "region": "Noxus",
+        "lane": "Top"
     },
     {
         "id": "Sivir",
@@ -2721,11 +2721,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "female",
-        "attackType": "range",
+        "gender": "Female",
+        "attackType": "Range",
         "releaseDate": 2009,
-        "region": "shurima",
-        "lane": "bottom"
+        "region": "Shurima",
+        "lane": "Bottom"
     },
     {
         "id": "Skarner",
@@ -2743,11 +2743,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "male",
-        "attackType": "close",
+        "gender": "Male",
+        "attackType": "Close",
         "releaseDate": 2011,
-        "region": "ixtal",
-        "lane": "top,jungle"
+        "region": "Ixtal",
+        "lane": "Top,Jungle"
     },
     {
         "id": "Smolder",
@@ -2765,11 +2765,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "male",
-        "attackType": "range",
+        "gender": "Male",
+        "attackType": "Range",
         "releaseDate": 2024,
-        "region": "runeterra",
-        "lane": "bottom"
+        "region": "Runeterra",
+        "lane": "Bottom"
     },
     {
         "id": "Sona",
@@ -2787,11 +2787,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "female",
-        "attackType": "range",
+        "gender": "Female",
+        "attackType": "Range",
         "releaseDate": 2010,
-        "region": "demacia",
-        "lane": "support"
+        "region": "Demacia",
+        "lane": "Support"
     },
     {
         "id": "Soraka",
@@ -2809,11 +2809,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "female",
-        "attackType": "range",
+        "gender": "Female",
+        "attackType": "Range",
         "releaseDate": 2009,
-        "region": "targon",
-        "lane": "support"
+        "region": "Targon",
+        "lane": "Support"
     },
     {
         "id": "Swain",
@@ -2831,11 +2831,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "male",
-        "attackType": "range",
+        "gender": "Male",
+        "attackType": "Range",
         "releaseDate": 2010,
-        "region": "noxus",
-        "lane": "mid,support"
+        "region": "Noxus",
+        "lane": "Mid,Support"
     },
     {
         "id": "Sylas",
@@ -2853,11 +2853,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "male",
-        "attackType": "close",
+        "gender": "Male",
+        "attackType": "Close",
         "releaseDate": 2019,
-        "region": "demacia",
-        "lane": "jungle,mid"
+        "region": "Demacia",
+        "lane": "Jungle,Mid"
     },
     {
         "id": "Syndra",
@@ -2875,11 +2875,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "female",
-        "attackType": "range",
+        "gender": "Female",
+        "attackType": "Range",
         "releaseDate": 2012,
-        "region": "ionia",
-        "lane": "mid"
+        "region": "Ionia",
+        "lane": "Mid"
     },
     {
         "id": "TahmKench",
@@ -2897,11 +2897,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "male",
-        "attackType": "close",
+        "gender": "Male",
+        "attackType": "Close",
         "releaseDate": 2015,
-        "region": "runeterra",
-        "lane": "top,support"
+        "region": "Runeterra",
+        "lane": "Top,Support"
     },
     {
         "id": "Taliyah",
@@ -2919,11 +2919,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "female",
-        "attackType": "range",
+        "gender": "Female",
+        "attackType": "Range",
         "releaseDate": 2016,
-        "region": "shurima",
-        "lane": "jungle,mid"
+        "region": "Shurima",
+        "lane": "Jungle,Mid"
     },
     {
         "id": "Talon",
@@ -2941,11 +2941,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "male",
-        "attackType": "close",
+        "gender": "Male",
+        "attackType": "Close",
         "releaseDate": 2011,
-        "region": "noxus",
-        "lane": "jungle,mid"
+        "region": "Noxus",
+        "lane": "Jungle,Mid"
     },
     {
         "id": "Taric",
@@ -2963,11 +2963,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "male",
-        "attackType": "close",
+        "gender": "Male",
+        "attackType": "Close",
         "releaseDate": 2009,
-        "region": "targon",
-        "lane": "support"
+        "region": "Targon",
+        "lane": "Support"
     },
     {
         "id": "Teemo",
@@ -2985,11 +2985,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "male",
-        "attackType": "range",
+        "gender": "Male",
+        "attackType": "Range",
         "releaseDate": 2009,
-        "region": "bandle",
-        "lane": "top"
+        "region": "Bandle",
+        "lane": "Top"
     },
     {
         "id": "Thresh",
@@ -3007,11 +3007,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "male",
-        "attackType": "range",
+        "gender": "Male",
+        "attackType": "Range",
         "releaseDate": 2013,
-        "region": "shadow-isles",
-        "lane": "support"
+        "region": "Shadow-isles",
+        "lane": "Support"
     },
     {
         "id": "Tristana",
@@ -3029,11 +3029,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "female",
-        "attackType": "range",
+        "gender": "Female",
+        "attackType": "Range",
         "releaseDate": 2009,
-        "region": "bandle",
-        "lane": "bottom"
+        "region": "Bandle",
+        "lane": "Bottom"
     },
     {
         "id": "Trundle",
@@ -3051,11 +3051,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "male",
-        "attackType": "close",
+        "gender": "Male",
+        "attackType": "Close",
         "releaseDate": 2010,
-        "region": "freljord",
-        "lane": "top"
+        "region": "Freljord",
+        "lane": "Top"
     },
     {
         "id": "Tryndamere",
@@ -3073,11 +3073,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "male",
-        "attackType": "close",
+        "gender": "Male",
+        "attackType": "Close",
         "releaseDate": 2009,
-        "region": "freljord",
-        "lane": "top"
+        "region": "Freljord",
+        "lane": "Top"
     },
     {
         "id": "TwistedFate",
@@ -3095,11 +3095,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "male",
-        "attackType": "range",
+        "gender": "Male",
+        "attackType": "Range",
         "releaseDate": 2009,
-        "region": "bilgewater",
-        "lane": "mid,bottom"
+        "region": "Bilgewater",
+        "lane": "Mid,Bottom"
     },
     {
         "id": "Twitch",
@@ -3117,11 +3117,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "male",
-        "attackType": "range",
+        "gender": "Male",
+        "attackType": "Range",
         "releaseDate": 2009,
-        "region": "zaun",
-        "lane": "bottom"
+        "region": "Zaun",
+        "lane": "Bottom"
     },
     {
         "id": "Udyr",
@@ -3139,11 +3139,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "male",
-        "attackType": "close",
+        "gender": "Male",
+        "attackType": "Close",
         "releaseDate": 2009,
-        "region": "freljord",
-        "lane": "top,jungle"
+        "region": "Freljord",
+        "lane": "Top,Jungle"
     },
     {
         "id": "Urgot",
@@ -3161,11 +3161,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "male",
-        "attackType": "range",
+        "gender": "Male",
+        "attackType": "Range",
         "releaseDate": 2010,
-        "region": "zaun",
-        "lane": "top"
+        "region": "Zaun",
+        "lane": "Top"
     },
     {
         "id": "Varus",
@@ -3183,11 +3183,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "male",
-        "attackType": "range",
+        "gender": "Male",
+        "attackType": "Range",
         "releaseDate": 2012,
-        "region": "ionia",
-        "lane": "bottom"
+        "region": "Ionia",
+        "lane": "Bottom"
     },
     {
         "id": "Vayne",
@@ -3205,11 +3205,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "female",
-        "attackType": "range",
+        "gender": "Female",
+        "attackType": "Range",
         "releaseDate": 2011,
-        "region": "demacia",
-        "lane": "bottom"
+        "region": "Demacia",
+        "lane": "Bottom"
     },
     {
         "id": "Veigar",
@@ -3227,11 +3227,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "male",
-        "attackType": "range",
+        "gender": "Male",
+        "attackType": "Range",
         "releaseDate": 2009,
-        "region": "bandle",
-        "lane": "mid"
+        "region": "Bandle",
+        "lane": "Mid"
     },
     {
         "id": "Velkoz",
@@ -3249,11 +3249,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "male",
-        "attackType": "range",
+        "gender": "Male",
+        "attackType": "Range",
         "releaseDate": 2014,
-        "region": "void",
-        "lane": "support"
+        "region": "Void",
+        "lane": "Support"
     },
     {
         "id": "Vex",
@@ -3271,11 +3271,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "female",
-        "attackType": "range",
+        "gender": "Female",
+        "attackType": "Range",
         "releaseDate": 2021,
-        "region": "shadow-isles",
-        "lane": "mid"
+        "region": "Shadow-isles",
+        "lane": "Mid"
     },
     {
         "id": "Vi",
@@ -3293,11 +3293,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "female",
-        "attackType": "close",
+        "gender": "Female",
+        "attackType": "Close",
         "releaseDate": 2012,
-        "region": "piltover",
-        "lane": "jungle"
+        "region": "Piltover",
+        "lane": "Jungle"
     },
     {
         "id": "Viego",
@@ -3315,11 +3315,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "male",
-        "attackType": "close",
+        "gender": "Male",
+        "attackType": "Close",
         "releaseDate": 2021,
-        "region": "shadow-isles",
-        "lane": "jungle"
+        "region": "Shadow-isles",
+        "lane": "Jungle"
     },
     {
         "id": "Viktor",
@@ -3337,11 +3337,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "male",
-        "attackType": "range",
+        "gender": "Male",
+        "attackType": "Range",
         "releaseDate": 2011,
-        "region": "zaun",
-        "lane": "mid"
+        "region": "Zaun",
+        "lane": "Mid"
     },
     {
         "id": "Vladimir",
@@ -3359,11 +3359,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "male",
-        "attackType": "range",
+        "gender": "Male",
+        "attackType": "Range",
         "releaseDate": 2010,
-        "region": "noxus",
-        "lane": "mid"
+        "region": "Noxus",
+        "lane": "Mid"
     },
     {
         "id": "Volibear",
@@ -3381,11 +3381,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "male",
-        "attackType": "close",
+        "gender": "Male",
+        "attackType": "Close",
         "releaseDate": 2011,
-        "region": "freljord",
-        "lane": "top"
+        "region": "Freljord",
+        "lane": "Top"
     },
     {
         "id": "Warwick",
@@ -3403,11 +3403,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "male",
-        "attackType": "close",
+        "gender": "Male",
+        "attackType": "Close",
         "releaseDate": 2009,
-        "region": "zaun",
-        "lane": "jungle"
+        "region": "Zaun",
+        "lane": "Jungle"
     },
     {
         "id": "Wukong",
@@ -3425,11 +3425,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "male",
-        "attackType": "close",
+        "gender": "Male",
+        "attackType": "Close",
         "releaseDate": 2011,
-        "region": "ionia",
-        "lane": "jungle"
+        "region": "Ionia",
+        "lane": "Jungle"
     },
     {
         "id": "Xayah",
@@ -3447,11 +3447,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "female",
-        "attackType": "range",
+        "gender": "Female",
+        "attackType": "Range",
         "releaseDate": 2017,
-        "region": "ionia",
-        "lane": "bottom"
+        "region": "Ionia",
+        "lane": "Bottom"
     },
     {
         "id": "Xerath",
@@ -3469,11 +3469,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "male",
-        "attackType": "range",
+        "gender": "Male",
+        "attackType": "Range",
         "releaseDate": 2011,
-        "region": "shurima",
-        "lane": "mid,support"
+        "region": "Shurima",
+        "lane": "Mid,Support"
     },
     {
         "id": "XinZhao",
@@ -3491,11 +3491,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "male",
-        "attackType": "close",
+        "gender": "Male",
+        "attackType": "Close",
         "releaseDate": 2010,
-        "region": "demacia",
-        "lane": "jungle"
+        "region": "Demacia",
+        "lane": "Jungle"
     },
     {
         "id": "Yasuo",
@@ -3513,11 +3513,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "male",
-        "attackType": "close",
+        "gender": "Male",
+        "attackType": "Close",
         "releaseDate": 2013,
-        "region": "ionia",
-        "lane": "top,mid,bottom"
+        "region": "Ionia",
+        "lane": "Top,Mid,Bottom"
     },
     {
         "id": "Yone",
@@ -3535,11 +3535,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "male",
-        "attackType": "close",
+        "gender": "Male",
+        "attackType": "Close",
         "releaseDate": 2020,
-        "region": "ionia",
-        "lane": "top,mid"
+        "region": "Ionia",
+        "lane": "Top,Mid"
     },
     {
         "id": "Yorick",
@@ -3557,11 +3557,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "male",
-        "attackType": "close",
+        "gender": "Male",
+        "attackType": "Close",
         "releaseDate": 2011,
-        "region": "shadow-isles",
-        "lane": "top"
+        "region": "Shadow-isles",
+        "lane": "Top"
     },
     {
         "id": "Yunara",
@@ -3579,11 +3579,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "female",
-        "attackType": "range",
-        "releaseDate":2025,
-        "region": "ionia",
-        "lane":"bottom"
+        "gender": "Female",
+        "attackType": "Range",
+        "releaseDate": 2025,
+        "region": "Ionia",
+        "lane": "Bottom"
     },
     {
         "id": "Yuumi",
@@ -3601,11 +3601,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "female",
-        "attackType": "range",
+        "gender": "Female",
+        "attackType": "Range",
         "releaseDate": 2019,
-        "region": "bandle",
-        "lane": "support"
+        "region": "Bandle",
+        "lane": "Support"
     },
     {
         "id": "Zaahen",
@@ -3623,11 +3623,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "male",
-        "attackType": "close",
-        "releaseDate":2025,
-        "region": "runeterra",
-        "lane":"top,jungle"
+        "gender": "Male",
+        "attackType": "Close",
+        "releaseDate": 2025,
+        "region": "Runeterra",
+        "lane": "Top,Jungle"
     },
     {
         "id": "Zac",
@@ -3645,11 +3645,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "male",
-        "attackType": "close",
+        "gender": "Male",
+        "attackType": "Close",
         "releaseDate": 2013,
-        "region": "zaun",
-        "lane": "jungle"
+        "region": "Zaun",
+        "lane": "Jungle"
     },
     {
         "id": "Zed",
@@ -3667,11 +3667,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "male",
-        "attackType": "close",
+        "gender": "Male",
+        "attackType": "Close",
         "releaseDate": 2012,
-        "region": "ionia",
-        "lane": "jungle,mid"
+        "region": "Ionia",
+        "lane": "Jungle,Mid"
     },
     {
         "id": "Zeri",
@@ -3689,11 +3689,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "female",
-        "attackType": "range",
+        "gender": "Female",
+        "attackType": "Range",
         "releaseDate": 2022,
-        "region": "zaun",
-        "lane": "bottom"
+        "region": "Zaun",
+        "lane": "Bottom"
     },
     {
         "id": "Ziggs",
@@ -3711,11 +3711,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "male",
-        "attackType": "range",
+        "gender": "Male",
+        "attackType": "Range",
         "releaseDate": 2012,
-        "region": "zaun",
-        "lane": "bottom"
+        "region": "Zaun",
+        "lane": "Bottom"
     },
     {
         "id": "Zilean",
@@ -3733,11 +3733,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "male",
-        "attackType": "range",
+        "gender": "Male",
+        "attackType": "Range",
         "releaseDate": 2009,
-        "region": "runeterra",
-        "lane": "support"
+        "region": "Runeterra",
+        "lane": "Support"
     },
     {
         "id": "Zoe",
@@ -3755,11 +3755,11 @@
             "w": 48,
             "h": 48
         },
-        "gender": "female",
-        "attackType": "range",
+        "gender": "Female",
+        "attackType": "Range",
         "releaseDate": 2017,
-        "region": "targon",
-        "lane": "mid"
+        "region": "Targon",
+        "lane": "Mid"
     },
     {
         "id": "Zyra",
@@ -3777,10 +3777,10 @@
             "w": 48,
             "h": 48
         },
-        "gender": "female",
-        "attackType": "range",
+        "gender": "Female",
+        "attackType": "Range",
         "releaseDate": 2012,
-        "region": "ixtal",
-        "lane": "support"
+        "region": "Ixtal",
+        "lane": "Support"
     }
 ]
