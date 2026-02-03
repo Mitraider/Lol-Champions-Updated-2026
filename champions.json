@@ -393,7 +393,7 @@
         "attackType": "Range",
         "releaseDate": 2011,
         "region": "Runeterra",
-        "lane": "Jungle,Support"
+        "lane": "Jungle,Mid,Support"
     },
     {
         "id": "Braum",
@@ -742,7 +742,7 @@
             "h": 48
         },
         "gender": "Male",
-        "attackType": "Close",
+        "attackType": "Range",
         "releaseDate": 2009,
         "region": "Runeterra",
         "lane": "Jungle"
